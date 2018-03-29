@@ -17,3 +17,5 @@ Can I get speed and reliability data?
 - Stay tuned!
 
 Try out a query here: https://bit.ly/2uqo5ss
+It returns all Muni buses running on the 14, 14R, and 49 routes between 4pm and 6pm on March 28, 2018.
+You can learn more about our GraphQL types and schema by clicking on `Docs` at the top-right of the page.
