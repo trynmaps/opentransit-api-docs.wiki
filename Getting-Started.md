@@ -1,4 +1,4 @@
-OpenTransit API uses GraphQL.
+OpenTransit API uses GraphQL. Read more about GraphQL here: http://graphql.org/
 
 What can I access?
 
