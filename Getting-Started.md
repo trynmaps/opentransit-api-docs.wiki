@@ -1,0 +1,19 @@
+OpenTransit API uses GraphQL.
+
+What can I access?
+
+- Currently, you can access the locations of all Muni (San Francisco), TTC (Toronto), and Marin Transit (Marin County) vehicles during any time interval.
+
+How big can the time interval be?
+
+- We don't have any set limit, and we also don't have any pagination enabled. If it times out in our database (over 10 seconds), then the response will be empty. For San Francisco, time intervals of up to a few hours succeed, which includes tens of thousands of vehicles.
+
+How granular can I be?
+
+- Currently you can set the transit agency and routes. We plan on adding requesting by vehicle ID and a geofence soon.
+
+Can I get speed and reliability data?
+
+- Stay tuned!
+
+Try out a query here: https://bit.ly/2uqo5ss
