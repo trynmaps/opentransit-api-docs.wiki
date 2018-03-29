@@ -2,7 +2,7 @@ OpenTransit API uses GraphQL.
 
 What can I access?
 
-- Currently, you can access the locations of all Muni (San Francisco), TTC (Toronto), and Marin Transit (Marin County) vehicles during any time interval.
+- You can access the locations of all Muni (San Francisco), TTC (Toronto), and Marin Transit (Marin County) vehicles during any time interval.
 
 How big can the time interval be?
 
