@@ -6,7 +6,7 @@ What can I access?
 
 How big can the time interval be?
 
-- We don't have any set limit, and we also don't have any pagination or streaming set up. If it times out in our database (over 10 seconds), then the response will be empty. For San Francisco, time intervals of up to a few hours succeed, which includes tens of thousands of vehicles.
+- We don't have any set limit, and we also don't have any pagination or streaming set up. If it times out in our database (over 10 seconds), then the response will be empty. For San Francisco, time intervals of up to a few hours will succeed, and will return tens of thousands of vehicles.
 
 How granular can I be?
 
